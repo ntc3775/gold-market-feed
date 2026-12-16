@@ -1,7 +1,7 @@
 {
     "schema":  "gold-market-feed/mt4-v1",
     "ea_version":  "1.01",
-    "generated_at_jst":  "2026-12-16T11:01:17+09:00",
+    "generated_at_jst":  "2026-12-16T11:04:17+09:00",
     "terminal_connected":  true,
     "server":  "FXGT-Live3",
     "server_utc_offset_seconds":  10800,
@@ -12,10 +12,10 @@
                                   "status":  "OK",
                                   "reason":  null,
                                   "last":  {
-                                               "bid":  3684.36,
-                                               "ask":  3684.79,
-                                               "mid":  3684.575,
-                                               "observed_at_jst":  "2026-12-16T11:01:18+09:00",
+                                               "bid":  3684.22,
+                                               "ask":  3684.64,
+                                               "mid":  3684.430,
+                                               "observed_at_jst":  "2026-12-16T11:04:18+09:00",
                                                "tick_age_seconds":  0
                                            },
                                   "prev_hour":  {
@@ -36,11 +36,11 @@
                                                        "end_jst":  "2026-12-16T12:00:00+09:00",
                                                        "open":  3687.02,
                                                        "high":  3687.17,
-                                                       "low":  3683.36,
-                                                       "close":  3684.33,
-                                                       "range":  3.81,
-                                                       "change":  -2.69,
-                                                       "change_pct":  -0.073,
+                                                       "low":  3681.90,
+                                                       "close":  3684.10,
+                                                       "range":  5.27,
+                                                       "change":  -2.92,
+                                                       "change_pct":  -0.079,
                                                        "confirmed":  false,
                                                        "price":  "bid"
                                                    }
@@ -51,11 +51,11 @@
                                "status":  "OK",
                                "reason":  null,
                                "last":  {
-                                            "bid":  47542.72,
-                                            "ask":  47546.94,
-                                            "mid":  47544.830,
-                                            "observed_at_jst":  "2026-12-16T11:01:16+09:00",
-                                            "tick_age_seconds":  1
+                                            "bid":  47538.79,
+                                            "ask":  47543.01,
+                                            "mid":  47540.900,
+                                            "observed_at_jst":  "2026-12-16T11:04:18+09:00",
+                                            "tick_age_seconds":  0
                                         },
                                "prev_hour":  {
                                                  "start_jst":  "2026-12-16T10:00:00+09:00",
@@ -74,12 +74,12 @@
                                                     "start_jst":  "2026-12-16T11:00:00+09:00",
                                                     "end_jst":  "2026-12-16T12:00:00+09:00",
                                                     "open":  47544.95,
-                                                    "high":  47552.36,
-                                                    "low":  47536.14,
-                                                    "close":  47542.72,
-                                                    "range":  16.22,
-                                                    "change":  -2.23,
-                                                    "change_pct":  -0.005,
+                                                    "high":  47555.84,
+                                                    "low":  47535.76,
+                                                    "close":  47538.27,
+                                                    "range":  20.08,
+                                                    "change":  -6.68,
+                                                    "change_pct":  -0.014,
                                                     "confirmed":  false,
                                                     "price":  "bid"
                                                 }
@@ -90,10 +90,10 @@
                                      "status":  "OK",
                                      "reason":  null,
                                      "last":  {
-                                                  "bid":  25631.85,
-                                                  "ask":  25634.80,
-                                                  "mid":  25633.325,
-                                                  "observed_at_jst":  "2026-12-16T11:01:19+09:00",
+                                                  "bid":  25643.83,
+                                                  "ask":  25646.87,
+                                                  "mid":  25645.350,
+                                                  "observed_at_jst":  "2026-12-16T11:04:19+09:00",
                                                   "tick_age_seconds":  0
                                               },
                                      "prev_hour":  {
@@ -113,12 +113,12 @@
                                                           "start_jst":  "2026-12-16T11:00:00+09:00",
                                                           "end_jst":  "2026-12-16T12:00:00+09:00",
                                                           "open":  25645.88,
-                                                          "high":  25645.88,
+                                                          "high":  25653.80,
                                                           "low":  25627.28,
-                                                          "close":  25631.25,
-                                                          "range":  18.60,
-                                                          "change":  -14.63,
-                                                          "change_pct":  -0.057,
+                                                          "close":  25643.82,
+                                                          "range":  26.52,
+                                                          "change":  -2.06,
+                                                          "change_pct":  -0.008,
                                                           "confirmed":  false,
                                                           "price":  "bid"
                                                       }
@@ -129,11 +129,11 @@
                                "status":  "OK",
                                "reason":  null,
                                "last":  {
-                                            "bid":  75.97,
-                                            "ask":  76.11,
-                                            "mid":  76.040,
-                                            "observed_at_jst":  "2026-12-16T11:01:18+09:00",
-                                            "tick_age_seconds":  0
+                                            "bid":  75.96,
+                                            "ask":  76.10,
+                                            "mid":  76.030,
+                                            "observed_at_jst":  "2026-12-16T11:04:15+09:00",
+                                            "tick_age_seconds":  2
                                         },
                                "prev_hour":  {
                                                  "start_jst":  "2026-12-16T10:00:00+09:00",
@@ -152,10 +152,10 @@
                                                     "start_jst":  "2026-12-16T11:00:00+09:00",
                                                     "end_jst":  "2026-12-16T12:00:00+09:00",
                                                     "open":  75.92,
-                                                    "high":  75.97,
+                                                    "high":  75.98,
                                                     "low":  75.90,
                                                     "close":  75.96,
-                                                    "range":  0.07,
+                                                    "range":  0.08,
                                                     "change":  0.04,
                                                     "change_pct":  0.053,
                                                     "confirmed":  false,
@@ -168,11 +168,11 @@
                                   "status":  "OK",
                                   "reason":  null,
                                   "last":  {
-                                               "bid":  44679.08,
-                                               "ask":  44705.90,
-                                               "mid":  44692.490,
-                                               "observed_at_jst":  "2026-12-16T11:01:19+09:00",
-                                               "tick_age_seconds":  0
+                                               "bid":  44802.10,
+                                               "ask":  44830.06,
+                                               "mid":  44816.080,
+                                               "observed_at_jst":  "2026-12-16T11:04:16+09:00",
+                                               "tick_age_seconds":  1
                                            },
                                   "prev_hour":  {
                                                     "start_jst":  "2026-12-16T10:00:00+09:00",
@@ -191,12 +191,12 @@
                                                        "start_jst":  "2026-12-16T11:00:00+09:00",
                                                        "end_jst":  "2026-12-16T12:00:00+09:00",
                                                        "open":  44646.12,
-                                                       "high":  44717.78,
+                                                       "high":  44808.49,
                                                        "low":  44629.47,
-                                                       "close":  44677.75,
-                                                       "range":  88.31,
-                                                       "change":  31.63,
-                                                       "change_pct":  0.071,
+                                                       "close":  44802.10,
+                                                       "range":  179.02,
+                                                       "change":  155.98,
+                                                       "change_pct":  0.349,
                                                        "confirmed":  false,
                                                        "price":  "bid"
                                                    }
@@ -211,7 +211,7 @@
                                                  "ask":  16.631,
                                                  "mid":  16.1800,
                                                  "observed_at_jst":  "2026-08-19T09:57:45+09:00",
-                                                 "tick_age_seconds":  10285412
+                                                 "tick_age_seconds":  10285592
                                              },
                                     "prev_hour":  {
                                                       "start_jst":  "2026-12-16T10:00:00+09:00",
@@ -230,9 +230,9 @@
                                "status":  "OK",
                                "reason":  null,
                                "last":  {
-                                            "value":  105.859,
-                                            "observed_at_jst":  "2026-12-16T11:01:18+09:00",
-                                            "tick_age_seconds":  1
+                                            "value":  105.873,
+                                            "observed_at_jst":  "2026-12-16T11:04:19+09:00",
+                                            "tick_age_seconds":  2
                                         },
                                "prev_hour":  {
                                                  "start_jst":  "2026-12-16T10:00:00+09:00",
@@ -252,12 +252,12 @@
                                                     "start_jst":  "2026-12-16T11:00:00+09:00",
                                                     "end_jst":  "2026-12-16T12:00:00+09:00",
                                                     "open":  105.851,
-                                                    "close":  105.860,
-                                                    "high":  105.860,
+                                                    "close":  105.873,
+                                                    "high":  105.873,
                                                     "low":  105.851,
-                                                    "range":  0.009,
-                                                    "change":  0.009,
-                                                    "change_pct":  0.009,
+                                                    "range":  0.022,
+                                                    "change":  0.022,
+                                                    "change_pct":  0.021,
                                                     "high_low_method":  "m5_close_samples",
                                                     "samples":  1,
                                                     "confirmed":  false
@@ -315,9 +315,9 @@
                                                  "open":  3703.48,
                                                  "high":  3710.71,
                                                  "low":  3677.16,
-                                                 "close":  3684.36,
-                                                 "rsi14":  44.74,
-                                                 "sma20":  3689.44,
+                                                 "close":  3684.22,
+                                                 "rsi14":  44.73,
+                                                 "sma20":  3689.43,
                                                  "confirmed":  false
                                              },
                                  "closed":  [
@@ -359,9 +359,9 @@
                                                  "open":  3703.48,
                                                  "high":  3710.71,
                                                  "low":  3677.16,
-                                                 "close":  3684.36,
-                                                 "rsi14":  44.70,
-                                                 "sma20":  3695.24,
+                                                 "close":  3684.22,
+                                                 "rsi14":  44.67,
+                                                 "sma20":  3695.23,
                                                  "confirmed":  false
                                              },
                                  "closed":  [
@@ -402,9 +402,9 @@
                                                  "open_time_jst":  "2026-12-16T11:00:00+09:00",
                                                  "open":  3687.02,
                                                  "high":  3687.17,
-                                                 "low":  3683.36,
-                                                 "close":  3684.36,
-                                                 "rsi14":  43.94,
+                                                 "low":  3681.90,
+                                                 "close":  3684.22,
+                                                 "rsi14":  43.89,
                                                  "sma20":  3699.97,
                                                  "confirmed":  false
                                              },
@@ -446,10 +446,10 @@
                                                   "open_time_jst":  "2026-12-16T11:00:00+09:00",
                                                   "open":  3687.02,
                                                   "high":  3687.17,
-                                                  "low":  3683.36,
-                                                  "close":  3684.36,
-                                                  "rsi14":  36.70,
-                                                  "sma20":  3697.65,
+                                                  "low":  3681.90,
+                                                  "close":  3684.22,
+                                                  "rsi14":  36.60,
+                                                  "sma20":  3697.64,
                                                   "confirmed":  false
                                               },
                                   "closed":  [
@@ -490,10 +490,10 @@
                                                  "open_time_jst":  "2026-12-16T11:00:00+09:00",
                                                  "open":  3687.02,
                                                  "high":  3687.17,
-                                                 "low":  3683.36,
-                                                 "close":  3684.36,
-                                                 "rsi14":  38.19,
-                                                 "sma20":  3691.15,
+                                                 "low":  3681.90,
+                                                 "close":  3684.22,
+                                                 "rsi14":  38.02,
+                                                 "sma20":  3691.14,
                                                  "confirmed":  false
                                              },
                                  "closed":  [
@@ -530,9 +530,9 @@
                                             ]
                              }
                   },
-    "published_at_jst":  "2026-12-16T11:02:02+09:00",
+    "published_at_jst":  "2026-12-16T11:04:34+09:00",
     "feed_status":  "OK",
-    "mt4_file_age_minutes":  0.7,
+    "mt4_file_age_minutes":  0.3,
     "timezone":  "Asia/Tokyo (UTC+09:00)。時刻はすべて日本時間",
     "asset_names":  {
                         "XAUUSD":  "XAU/USD（FXGT）",
