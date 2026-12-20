@@ -1,7 +1,7 @@
 {
     "schema":  "gold-market-feed/mt4-v1",
     "ea_version":  "1.01",
-    "generated_at_jst":  "2026-12-21T06:01:08+09:00",
+    "generated_at_jst":  "2026-12-21T07:01:38+09:00",
     "terminal_connected":  true,
     "server":  "FXGT-Live3",
     "server_utc_offset_seconds":  10800,
@@ -16,15 +16,15 @@
                                                "ask":  3658.18,
                                                "mid":  3657.970,
                                                "observed_at_jst":  "2026-12-19T06:54:59+09:00",
-                                               "tick_age_seconds":  169569
+                                               "tick_age_seconds":  173199
                                            },
                                   "prev_hour":  {
-                                                    "start_jst":  "2026-12-21T05:00:00+09:00",
+                                                    "start_jst":  "2026-12-21T06:00:00+09:00",
                                                     "status":  "NO_BAR",
                                                     "note":  "history_not_synced_or_no_trades"
                                                 },
                                   "current_hour":  {
-                                                       "start_jst":  "2026-12-21T06:00:00+09:00",
+                                                       "start_jst":  "2026-12-21T07:00:00+09:00",
                                                        "status":  "NO_BAR",
                                                        "note":  "history_not_synced_or_no_trades"
                                                    }
@@ -39,15 +39,15 @@
                                             "ask":  49623.51,
                                             "mid":  49621.400,
                                             "observed_at_jst":  "2026-12-19T06:54:59+09:00",
-                                            "tick_age_seconds":  169569
+                                            "tick_age_seconds":  173199
                                         },
                                "prev_hour":  {
-                                                 "start_jst":  "2026-12-21T05:00:00+09:00",
+                                                 "start_jst":  "2026-12-21T06:00:00+09:00",
                                                  "status":  "NO_BAR",
                                                  "note":  "history_not_synced_or_no_trades"
                                              },
                                "current_hour":  {
-                                                    "start_jst":  "2026-12-21T06:00:00+09:00",
+                                                    "start_jst":  "2026-12-21T07:00:00+09:00",
                                                     "status":  "NO_BAR",
                                                     "note":  "history_not_synced_or_no_trades"
                                                 }
@@ -62,15 +62,15 @@
                                                   "ask":  27842.37,
                                                   "mid":  27840.895,
                                                   "observed_at_jst":  "2026-12-19T06:54:59+09:00",
-                                                  "tick_age_seconds":  169569
+                                                  "tick_age_seconds":  173199
                                               },
                                      "prev_hour":  {
-                                                       "start_jst":  "2026-12-21T05:00:00+09:00",
+                                                       "start_jst":  "2026-12-21T06:00:00+09:00",
                                                        "status":  "NO_BAR",
                                                        "note":  "history_not_synced_or_no_trades"
                                                    },
                                      "current_hour":  {
-                                                          "start_jst":  "2026-12-21T06:00:00+09:00",
+                                                          "start_jst":  "2026-12-21T07:00:00+09:00",
                                                           "status":  "NO_BAR",
                                                           "note":  "history_not_synced_or_no_trades"
                                                       }
@@ -85,15 +85,15 @@
                                             "ask":  81.03,
                                             "mid":  80.960,
                                             "observed_at_jst":  "2026-12-19T06:54:58+09:00",
-                                            "tick_age_seconds":  169570
+                                            "tick_age_seconds":  173200
                                         },
                                "prev_hour":  {
-                                                 "start_jst":  "2026-12-21T05:00:00+09:00",
+                                                 "start_jst":  "2026-12-21T06:00:00+09:00",
                                                  "status":  "NO_BAR",
                                                  "note":  "history_not_synced_or_no_trades"
                                              },
                                "current_hour":  {
-                                                    "start_jst":  "2026-12-21T06:00:00+09:00",
+                                                    "start_jst":  "2026-12-21T07:00:00+09:00",
                                                     "status":  "NO_BAR",
                                                     "note":  "history_not_synced_or_no_trades"
                                                 }
@@ -104,21 +104,37 @@
                                   "status":  "OK",
                                   "reason":  null,
                                   "last":  {
-                                               "bid":  46646.03,
-                                               "ask":  46673.51,
-                                               "mid":  46659.770,
-                                               "observed_at_jst":  "2026-12-21T06:01:05+09:00",
-                                               "tick_age_seconds":  3
+                                               "bid":  46462.93,
+                                               "ask":  46490.36,
+                                               "mid":  46476.645,
+                                               "observed_at_jst":  "2026-12-21T07:01:39+09:00",
+                                               "tick_age_seconds":  0
                                            },
                                   "prev_hour":  {
-                                                    "start_jst":  "2026-12-21T05:00:00+09:00",
-                                                    "status":  "NO_BAR",
-                                                    "note":  "history_not_synced_or_no_trades"
+                                                    "start_jst":  "2026-12-21T06:00:00+09:00",
+                                                    "end_jst":  "2026-12-21T07:00:00+09:00",
+                                                    "open":  46625.88,
+                                                    "high":  46744.86,
+                                                    "low":  46191.28,
+                                                    "close":  46427.06,
+                                                    "range":  553.58,
+                                                    "change":  -198.82,
+                                                    "change_pct":  -0.426,
+                                                    "confirmed":  true,
+                                                    "price":  "bid"
                                                 },
                                   "current_hour":  {
-                                                       "start_jst":  "2026-12-21T06:00:00+09:00",
-                                                       "status":  "NO_BAR",
-                                                       "note":  "history_not_synced_or_no_trades"
+                                                       "start_jst":  "2026-12-21T07:00:00+09:00",
+                                                       "end_jst":  "2026-12-21T08:00:00+09:00",
+                                                       "open":  46431.89,
+                                                       "high":  46493.59,
+                                                       "low":  46431.89,
+                                                       "close":  46472.81,
+                                                       "range":  61.70,
+                                                       "change":  40.92,
+                                                       "change_pct":  0.088,
+                                                       "confirmed":  false,
+                                                       "price":  "bid"
                                                    }
                               },
                    "VIX_FXGT":  {
@@ -131,15 +147,15 @@
                                                  "ask":  16.631,
                                                  "mid":  16.1800,
                                                  "observed_at_jst":  "2026-08-19T09:57:45+09:00",
-                                                 "tick_age_seconds":  10699403
+                                                 "tick_age_seconds":  10703033
                                              },
                                     "prev_hour":  {
-                                                      "start_jst":  "2026-12-21T05:00:00+09:00",
+                                                      "start_jst":  "2026-12-21T06:00:00+09:00",
                                                       "status":  "NO_BAR",
                                                       "note":  "history_not_synced_or_no_trades"
                                                   },
                                     "current_hour":  {
-                                                         "start_jst":  "2026-12-21T06:00:00+09:00",
+                                                         "start_jst":  "2026-12-21T07:00:00+09:00",
                                                          "status":  "NO_BAR",
                                                          "note":  "history_not_synced_or_no_trades"
                                                      }
@@ -147,20 +163,20 @@
                    "DXY":  {
                                "source":  "FXGT MT4 (synthetic: ICE USDX formula on EURUSD,USDJPY,GBPUSD,USDCAD,USDSEK,USDCHF mid)",
                                "synthetic":  true,
-                               "status":  "MARKET_CLOSED",
-                               "reason":  "EURUSD:session_closed",
+                               "status":  "OK",
+                               "reason":  null,
                                "last":  {
-                                            "value":  106.447,
-                                            "observed_at_jst":  "2026-12-19T06:54:59+09:00",
-                                            "tick_age_seconds":  169572
+                                            "value":  106.382,
+                                            "observed_at_jst":  "2026-12-21T07:01:35+09:00",
+                                            "tick_age_seconds":  94
                                         },
                                "prev_hour":  {
-                                                 "start_jst":  "2026-12-21T05:00:00+09:00",
+                                                 "start_jst":  "2026-12-21T06:00:00+09:00",
                                                  "status":  "NO_BAR",
                                                  "note":  "history_not_synced_or_no_trades"
                                              },
                                "current_hour":  {
-                                                    "start_jst":  "2026-12-21T06:00:00+09:00",
+                                                    "start_jst":  "2026-12-21T07:00:00+09:00",
                                                     "status":  "NO_BAR",
                                                     "note":  "history_not_synced_or_no_trades"
                                                 }
@@ -432,9 +448,9 @@
                                             ]
                              }
                   },
-    "published_at_jst":  "2026-12-21T06:02:03+09:00",
+    "published_at_jst":  "2026-12-21T07:02:03+09:00",
     "feed_status":  "OK",
-    "mt4_file_age_minutes":  0.9,
+    "mt4_file_age_minutes":  0.4,
     "timezone":  "Asia/Tokyo (UTC+09:00)。時刻はすべて日本時間",
     "asset_names":  {
                         "XAUUSD":  "XAU/USD（FXGT）",
