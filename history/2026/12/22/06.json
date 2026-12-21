@@ -1,0 +1,562 @@
+{
+    "schema":  "gold-market-feed/mt4-v1",
+    "ea_version":  "1.01",
+    "generated_at_jst":  "2026-12-22T06:02:02+09:00",
+    "terminal_connected":  true,
+    "server":  "FXGT-Live3",
+    "server_utc_offset_seconds":  10800,
+    "assets":  {
+                   "XAUUSD":  {
+                                  "source":  "FXGT MT4",
+                                  "broker_symbol":  "XAUUSD",
+                                  "status":  "OK",
+                                  "reason":  null,
+                                  "last":  {
+                                               "bid":  3618.13,
+                                               "ask":  3618.55,
+                                               "mid":  3618.340,
+                                               "observed_at_jst":  "2026-12-22T06:02:02+09:00",
+                                               "tick_age_seconds":  0
+                                           },
+                                  "prev_hour":  {
+                                                    "start_jst":  "2026-12-22T05:00:00+09:00",
+                                                    "end_jst":  "2026-12-22T06:00:00+09:00",
+                                                    "open":  3617.87,
+                                                    "high":  3618.83,
+                                                    "low":  3611.96,
+                                                    "close":  3617.43,
+                                                    "range":  6.87,
+                                                    "change":  -0.44,
+                                                    "change_pct":  -0.012,
+                                                    "confirmed":  true,
+                                                    "price":  "bid"
+                                                },
+                                  "current_hour":  {
+                                                       "start_jst":  "2026-12-22T06:00:00+09:00",
+                                                       "end_jst":  "2026-12-22T07:00:00+09:00",
+                                                       "open":  3617.49,
+                                                       "high":  3618.33,
+                                                       "low":  3617.24,
+                                                       "close":  3618.14,
+                                                       "range":  1.09,
+                                                       "change":  0.65,
+                                                       "change_pct":  0.018,
+                                                       "confirmed":  false,
+                                                       "price":  "bid"
+                                                   }
+                              },
+                   "DOW":  {
+                               "source":  "FXGT MT4",
+                               "broker_symbol":  "US30",
+                               "status":  "OK",
+                               "reason":  null,
+                               "last":  {
+                                            "bid":  49829.42,
+                                            "ask":  49833.64,
+                                            "mid":  49831.530,
+                                            "observed_at_jst":  "2026-12-22T06:02:03+09:00",
+                                            "tick_age_seconds":  0
+                                        },
+                               "prev_hour":  {
+                                                 "start_jst":  "2026-12-22T05:00:00+09:00",
+                                                 "end_jst":  "2026-12-22T06:00:00+09:00",
+                                                 "open":  49778.45,
+                                                 "high":  49849.33,
+                                                 "low":  49763.96,
+                                                 "close":  49806.44,
+                                                 "range":  85.37,
+                                                 "change":  27.99,
+                                                 "change_pct":  0.056,
+                                                 "confirmed":  true,
+                                                 "price":  "bid"
+                                             },
+                               "current_hour":  {
+                                                    "start_jst":  "2026-12-22T06:00:00+09:00",
+                                                    "end_jst":  "2026-12-22T07:00:00+09:00",
+                                                    "open":  49807.47,
+                                                    "high":  49826.31,
+                                                    "low":  49793.68,
+                                                    "close":  49824.44,
+                                                    "range":  32.63,
+                                                    "change":  16.97,
+                                                    "change_pct":  0.034,
+                                                    "confirmed":  false,
+                                                    "price":  "bid"
+                                                }
+                           },
+                   "NASDAQ100":  {
+                                     "source":  "FXGT MT4",
+                                     "broker_symbol":  "US100",
+                                     "status":  "OK",
+                                     "reason":  null,
+                                     "last":  {
+                                                  "bid":  27897.22,
+                                                  "ask":  27900.28,
+                                                  "mid":  27898.750,
+                                                  "observed_at_jst":  "2026-12-22T06:02:03+09:00",
+                                                  "tick_age_seconds":  0
+                                              },
+                                     "prev_hour":  {
+                                                       "start_jst":  "2026-12-22T05:00:00+09:00",
+                                                       "end_jst":  "2026-12-22T06:00:00+09:00",
+                                                       "open":  27806.31,
+                                                       "high":  27907.82,
+                                                       "low":  27790.00,
+                                                       "close":  27880.04,
+                                                       "range":  117.82,
+                                                       "change":  73.73,
+                                                       "change_pct":  0.265,
+                                                       "confirmed":  true,
+                                                       "price":  "bid"
+                                                   },
+                                     "current_hour":  {
+                                                          "start_jst":  "2026-12-22T06:00:00+09:00",
+                                                          "end_jst":  "2026-12-22T07:00:00+09:00",
+                                                          "open":  27879.83,
+                                                          "high":  27895.78,
+                                                          "low":  27861.15,
+                                                          "close":  27894.39,
+                                                          "range":  34.63,
+                                                          "change":  14.56,
+                                                          "change_pct":  0.052,
+                                                          "confirmed":  false,
+                                                          "price":  "bid"
+                                                      }
+                                 },
+                   "WTI":  {
+                               "source":  "FXGT MT4",
+                               "broker_symbol":  "USOil",
+                               "status":  "OK",
+                               "reason":  null,
+                               "last":  {
+                                            "bid":  81.53,
+                                            "ask":  81.66,
+                                            "mid":  81.595,
+                                            "observed_at_jst":  "2026-12-22T06:01:54+09:00",
+                                            "tick_age_seconds":  8
+                                        },
+                               "prev_hour":  {
+                                                 "start_jst":  "2026-12-22T05:00:00+09:00",
+                                                 "end_jst":  "2026-12-22T06:00:00+09:00",
+                                                 "open":  81.34,
+                                                 "high":  81.64,
+                                                 "low":  81.31,
+                                                 "close":  81.50,
+                                                 "range":  0.33,
+                                                 "change":  0.16,
+                                                 "change_pct":  0.197,
+                                                 "confirmed":  true,
+                                                 "price":  "bid"
+                                             },
+                               "current_hour":  {
+                                                    "start_jst":  "2026-12-22T06:00:00+09:00",
+                                                    "end_jst":  "2026-12-22T07:00:00+09:00",
+                                                    "open":  81.50,
+                                                    "high":  81.54,
+                                                    "low":  81.50,
+                                                    "close":  81.53,
+                                                    "range":  0.04,
+                                                    "change":  0.03,
+                                                    "change_pct":  0.037,
+                                                    "confirmed":  false,
+                                                    "price":  "bid"
+                                                }
+                           },
+                   "BTCUSD":  {
+                                  "source":  "FXGT MT4",
+                                  "broker_symbol":  "BTCUSD",
+                                  "status":  "OK",
+                                  "reason":  null,
+                                  "last":  {
+                                               "bid":  44779.96,
+                                               "ask":  44801.53,
+                                               "mid":  44790.745,
+                                               "observed_at_jst":  "2026-12-22T06:02:03+09:00",
+                                               "tick_age_seconds":  0
+                                           },
+                                  "prev_hour":  {
+                                                    "start_jst":  "2026-12-22T05:00:00+09:00",
+                                                    "end_jst":  "2026-12-22T06:00:00+09:00",
+                                                    "open":  44833.75,
+                                                    "high":  44860.95,
+                                                    "low":  44507.06,
+                                                    "close":  44734.67,
+                                                    "range":  353.89,
+                                                    "change":  -99.08,
+                                                    "change_pct":  -0.221,
+                                                    "confirmed":  true,
+                                                    "price":  "bid"
+                                                },
+                                  "current_hour":  {
+                                                       "start_jst":  "2026-12-22T06:00:00+09:00",
+                                                       "end_jst":  "2026-12-22T07:00:00+09:00",
+                                                       "open":  44730.58,
+                                                       "high":  44772.56,
+                                                       "low":  44698.17,
+                                                       "close":  44772.35,
+                                                       "range":  74.39,
+                                                       "change":  41.77,
+                                                       "change_pct":  0.093,
+                                                       "confirmed":  false,
+                                                       "price":  "bid"
+                                                   }
+                              },
+                   "VIX_FXGT":  {
+                                    "source":  "FXGT MT4",
+                                    "broker_symbol":  "VIX",
+                                    "status":  "DELAYED",
+                                    "reason":  "stale_tick",
+                                    "last":  {
+                                                 "bid":  15.729,
+                                                 "ask":  16.631,
+                                                 "mid":  16.1800,
+                                                 "observed_at_jst":  "2026-08-19T09:57:45+09:00",
+                                                 "tick_age_seconds":  10785857
+                                             },
+                                    "prev_hour":  {
+                                                      "start_jst":  "2026-12-22T05:00:00+09:00",
+                                                      "status":  "NO_BAR",
+                                                      "note":  "history_not_synced_or_no_trades"
+                                                  },
+                                    "current_hour":  {
+                                                         "start_jst":  "2026-12-22T06:00:00+09:00",
+                                                         "status":  "NO_BAR",
+                                                         "note":  "history_not_synced_or_no_trades"
+                                                     }
+                                },
+                   "DXY":  {
+                               "source":  "FXGT MT4 (synthetic: ICE USDX formula on EURUSD,USDJPY,GBPUSD,USDCAD,USDSEK,USDCHF mid)",
+                               "synthetic":  true,
+                               "status":  "OK",
+                               "reason":  null,
+                               "last":  {
+                                            "value":  106.194,
+                                            "observed_at_jst":  "2026-12-22T06:02:03+09:00",
+                                            "tick_age_seconds":  5
+                                        },
+                               "prev_hour":  {
+                                                 "start_jst":  "2026-12-22T05:00:00+09:00",
+                                                 "end_jst":  "2026-12-22T06:00:00+09:00",
+                                                 "open":  106.156,
+                                                 "close":  106.201,
+                                                 "high":  106.201,
+                                                 "low":  106.156,
+                                                 "range":  0.045,
+                                                 "change":  0.045,
+                                                 "change_pct":  0.042,
+                                                 "high_low_method":  "m5_close_samples",
+                                                 "samples":  12,
+                                                 "confirmed":  true
+                                             },
+                               "current_hour":  {
+                                                    "start_jst":  "2026-12-22T06:00:00+09:00",
+                                                    "end_jst":  "2026-12-22T07:00:00+09:00",
+                                                    "open":  106.200,
+                                                    "close":  106.195,
+                                                    "high":  106.200,
+                                                    "low":  106.195,
+                                                    "range":  0.005,
+                                                    "change":  -0.005,
+                                                    "change_pct":  -0.005,
+                                                    "high_low_method":  "m5_close_samples",
+                                                    "samples":  1,
+                                                    "confirmed":  false
+                                                }
+                           },
+                   "US10Y":  {
+                                 "source":  "U.S. Treasury Daily Par Yield Curve (10 Yr)",
+                                 "source_url":  "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
+                                 "status":  "OK",
+                                 "reason":  null,
+                                 "frequency":  "daily",
+                                 "last":  {
+                                              "value":  5.02,
+                                              "date":  "2026-12-21",
+                                              "observed_at_jst":  null
+                                          },
+                                 "prev_day":  {
+                                                  "value":  4.98,
+                                                  "date":  "2026-12-18",
+                                                  "change":  0.04
+                                              },
+                                 "prev_hour":  null,
+                                 "current_hour":  null,
+                                 "note":  "米10年債利回り（%）の日次値（米国時間の前営業日。毎時の値はなし）"
+                             },
+                   "VIX":  {
+                               "source":  "Cboe VIX daily history (close)",
+                               "source_url":  "https://www.cboe.com/tradable_products/vix/vix_historical_data/",
+                               "status":  "OK",
+                               "reason":  null,
+                               "frequency":  "daily",
+                               "last":  {
+                                            "value":  17.39,
+                                            "date":  "2026-12-18",
+                                            "observed_at_jst":  null
+                                        },
+                               "prev_day":  {
+                                                "value":  20.38,
+                                                "date":  "2026-12-17",
+                                                "change":  -2.99
+                                            },
+                               "prev_hour":  null,
+                               "current_hour":  null,
+                               "note":  "VIXの日次終値（米国時間の前営業日。毎時の値はなし）"
+                           }
+               },
+    "gold_bars":  {
+                      "symbol":  "XAUUSD",
+                      "price":  "bid",
+                      "rsi_period":  14,
+                      "sma_period":  20,
+                      "D1":  {
+                                 "forming":  {
+                                                 "open_time_jst":  "2026-12-22T06:00:00+09:00",
+                                                 "open":  3617.49,
+                                                 "high":  3618.33,
+                                                 "low":  3617.24,
+                                                 "close":  3618.13,
+                                                 "rsi14":  41.34,
+                                                 "sma20":  3701.26,
+                                                 "confirmed":  false
+                                             },
+                                 "closed":  [
+                                                {
+                                                    "open_time_jst":  "2026-12-21T06:00:00+09:00",
+                                                    "open":  3657.61,
+                                                    "high":  3689.93,
+                                                    "low":  3611.96,
+                                                    "close":  3617.43,
+                                                    "rsi14":  41.27,
+                                                    "sma20":  3703.05,
+                                                    "confirmed":  true
+                                                },
+                                                {
+                                                    "open_time_jst":  "2026-12-19T06:00:00+09:00",
+                                                    "open":  3647.60,
+                                                    "high":  3658.28,
+                                                    "low":  3647.60,
+                                                    "close":  3657.76,
+                                                    "rsi14":  43.95,
+                                                    "sma20":  3700.51,
+                                                    "confirmed":  true
+                                                },
+                                                {
+                                                    "open_time_jst":  "2026-12-18T06:00:00+09:00",
+                                                    "open":  3704.73,
+                                                    "high":  3712.28,
+                                                    "low":  3627.81,
+                                                    "close":  3647.58,
+                                                    "rsi14":  43.08,
+                                                    "sma20":  3696.34,
+                                                    "confirmed":  true
+                                                }
+                                            ]
+                             },
+                      "H4":  {
+                                 "forming":  {
+                                                 "open_time_jst":  "2026-12-22T06:00:00+09:00",
+                                                 "open":  3617.49,
+                                                 "high":  3618.33,
+                                                 "low":  3617.24,
+                                                 "close":  3618.13,
+                                                 "rsi14":  37.12,
+                                                 "sma20":  3656.92,
+                                                 "confirmed":  false
+                                             },
+                                 "closed":  [
+                                                {
+                                                    "open_time_jst":  "2026-12-22T04:00:00+09:00",
+                                                    "open":  3618.22,
+                                                    "high":  3621.41,
+                                                    "low":  3611.96,
+                                                    "close":  3617.43,
+                                                    "rsi14":  36.86,
+                                                    "sma20":  3658.92,
+                                                    "confirmed":  true
+                                                },
+                                                {
+                                                    "open_time_jst":  "2026-12-22T00:00:00+09:00",
+                                                    "open":  3624.77,
+                                                    "high":  3631.42,
+                                                    "low":  3613.53,
+                                                    "close":  3618.21,
+                                                    "rsi14":  37.02,
+                                                    "sma20":  3659.78,
+                                                    "confirmed":  true
+                                                },
+                                                {
+                                                    "open_time_jst":  "2026-12-21T20:00:00+09:00",
+                                                    "open":  3644.19,
+                                                    "high":  3648.52,
+                                                    "low":  3612.77,
+                                                    "close":  3624.67,
+                                                    "rsi14":  38.32,
+                                                    "sma20":  3661.18,
+                                                    "confirmed":  true
+                                                }
+                                            ]
+                             },
+                      "H1":  {
+                                 "forming":  {
+                                                 "open_time_jst":  "2026-12-22T06:00:00+09:00",
+                                                 "open":  3617.49,
+                                                 "high":  3618.33,
+                                                 "low":  3617.24,
+                                                 "close":  3618.13,
+                                                 "rsi14":  33.74,
+                                                 "sma20":  3638.06,
+                                                 "confirmed":  false
+                                             },
+                                 "closed":  [
+                                                {
+                                                    "open_time_jst":  "2026-12-22T05:00:00+09:00",
+                                                    "open":  3617.87,
+                                                    "high":  3618.83,
+                                                    "low":  3611.96,
+                                                    "close":  3617.43,
+                                                    "rsi14":  33.07,
+                                                    "sma20":  3640.68,
+                                                    "confirmed":  true
+                                                },
+                                                {
+                                                    "open_time_jst":  "2026-12-22T04:00:00+09:00",
+                                                    "open":  3618.22,
+                                                    "high":  3621.41,
+                                                    "low":  3615.36,
+                                                    "close":  3617.86,
+                                                    "rsi14":  33.26,
+                                                    "sma20":  3644.12,
+                                                    "confirmed":  true
+                                                },
+                                                {
+                                                    "open_time_jst":  "2026-12-22T03:00:00+09:00",
+                                                    "open":  3621.70,
+                                                    "high":  3625.72,
+                                                    "low":  3613.53,
+                                                    "close":  3618.21,
+                                                    "rsi14":  33.41,
+                                                    "sma20":  3646.93,
+                                                    "confirmed":  true
+                                                }
+                                            ]
+                             },
+                      "M15":  {
+                                  "forming":  {
+                                                  "open_time_jst":  "2026-12-22T06:00:00+09:00",
+                                                  "open":  3617.49,
+                                                  "high":  3618.33,
+                                                  "low":  3617.24,
+                                                  "close":  3618.13,
+                                                  "rsi14":  44.51,
+                                                  "sma20":  3619.84,
+                                                  "confirmed":  false
+                                              },
+                                  "closed":  [
+                                                 {
+                                                     "open_time_jst":  "2026-12-22T05:45:00+09:00",
+                                                     "open":  3616.54,
+                                                     "high":  3618.60,
+                                                     "low":  3615.42,
+                                                     "close":  3617.43,
+                                                     "rsi14":  43.53,
+                                                     "sma20":  3620.44,
+                                                     "confirmed":  true
+                                                 },
+                                                 {
+                                                     "open_time_jst":  "2026-12-22T05:30:00+09:00",
+                                                     "open":  3614.95,
+                                                     "high":  3618.83,
+                                                     "low":  3614.15,
+                                                     "close":  3616.55,
+                                                     "rsi14":  42.34,
+                                                     "sma20":  3621.03,
+                                                     "confirmed":  true
+                                                 },
+                                                 {
+                                                     "open_time_jst":  "2026-12-22T05:15:00+09:00",
+                                                     "open":  3613.89,
+                                                     "high":  3615.63,
+                                                     "low":  3611.97,
+                                                     "close":  3614.98,
+                                                     "rsi14":  40.26,
+                                                     "sma20":  3621.39,
+                                                     "confirmed":  true
+                                                 }
+                                             ]
+                              },
+                      "M5":  {
+                                 "forming":  {
+                                                 "open_time_jst":  "2026-12-22T06:00:00+09:00",
+                                                 "open":  3617.49,
+                                                 "high":  3618.33,
+                                                 "low":  3617.24,
+                                                 "close":  3618.13,
+                                                 "rsi14":  52.57,
+                                                 "sma20":  3616.35,
+                                                 "confirmed":  false
+                                             },
+                                 "closed":  [
+                                                {
+                                                    "open_time_jst":  "2026-12-22T05:55:00+09:00",
+                                                    "open":  3617.34,
+                                                    "high":  3618.60,
+                                                    "low":  3616.53,
+                                                    "close":  3617.43,
+                                                    "rsi14":  50.56,
+                                                    "sma20":  3616.33,
+                                                    "confirmed":  true
+                                                },
+                                                {
+                                                    "open_time_jst":  "2026-12-22T05:50:00+09:00",
+                                                    "open":  3616.36,
+                                                    "high":  3617.79,
+                                                    "low":  3615.42,
+                                                    "close":  3617.28,
+                                                    "rsi14":  50.13,
+                                                    "sma20":  3616.49,
+                                                    "confirmed":  true
+                                                },
+                                                {
+                                                    "open_time_jst":  "2026-12-22T05:45:00+09:00",
+                                                    "open":  3616.54,
+                                                    "high":  3617.90,
+                                                    "low":  3615.62,
+                                                    "close":  3616.40,
+                                                    "rsi14":  47.70,
+                                                    "sma20":  3616.67,
+                                                    "confirmed":  true
+                                                }
+                                            ]
+                             }
+                  },
+    "published_at_jst":  "2026-12-22T06:02:02+09:00",
+    "feed_status":  "OK",
+    "mt4_file_age_minutes":  0,
+    "timezone":  "Asia/Tokyo (UTC+09:00)。時刻はすべて日本時間",
+    "asset_names":  {
+                        "XAUUSD":  "XAU/USD（FXGT）",
+                        "DOW":  "ダウ30（FXGT US30 CFD）",
+                        "NASDAQ100":  "NASDAQ100（FXGT US100 CFD）",
+                        "WTI":  "WTI原油（FXGT USOil CFD）",
+                        "BTCUSD":  "BTC/USD（FXGT）",
+                        "DXY":  "ドル指数（FXGTの為替6ペアから合成。ICE公式値とはわずかに異なる）",
+                        "US10Y":  "米10年債利回り（米財務省・日次）",
+                        "VIX":  "VIX（Cboe・日次）",
+                        "VIX_FXGT":  "VIX（FXGT CFD。更新が止まっている場合あり）"
+                    },
+    "status_legend":  {
+                          "OK":  "正常（取引時間中・最新）",
+                          "MARKET_CLOSED":  "休場",
+                          "DELAYED":  "配信遅延（最終ティックが2分より古い、またはMT4が未接続）",
+                          "FETCH_FAILED":  "取得失敗",
+                          "MT4_FEED_STALE":  "MT4の書き出しが15分以上止まっている（PC・MT4・EAの停止の可能性）",
+                          "MT4_FEED_MISSING":  "MT4の出力ファイルがない"
+                      },
+    "field_notes":  {
+                        "prev_hour":  "直前の1時間（確定足。confirmed=true）",
+                        "current_hour":  "進行中の1時間（未確定足。confirmed=false）",
+                        "gold_bars":  "GOLDの日足・4時間足・1時間足・15分足・5分足。forming=未確定足、closed=確定足（新しい順）。価格はBid",
+                        "prices":  "FXGT の価格は Bid（足）と Bid/Ask/中値（最新値）"
+                    }
+}
