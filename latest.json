@@ -1,7 +1,7 @@
 {
     "schema":  "gold-market-feed/mt4-v1",
     "ea_version":  "1.01",
-    "generated_at_jst":  "2026-12-25T05:01:03+09:00",
+    "generated_at_jst":  "2026-12-25T06:01:04+09:00",
     "terminal_connected":  true,
     "server":  "FXGT-Live3",
     "server_utc_offset_seconds":  10800,
@@ -16,15 +16,15 @@
                                                "ask":  3637.24,
                                                "mid":  3637.040,
                                                "observed_at_jst":  "2026-12-25T03:44:58+09:00",
-                                               "tick_age_seconds":  4565
+                                               "tick_age_seconds":  8166
                                            },
                                   "prev_hour":  {
-                                                    "start_jst":  "2026-12-25T04:00:00+09:00",
+                                                    "start_jst":  "2026-12-25T05:00:00+09:00",
                                                     "status":  "NO_BAR",
                                                     "note":  "history_not_synced_or_no_trades"
                                                 },
                                   "current_hour":  {
-                                                       "start_jst":  "2026-12-25T05:00:00+09:00",
+                                                       "start_jst":  "2026-12-25T06:00:00+09:00",
                                                        "status":  "NO_BAR",
                                                        "note":  "history_not_synced_or_no_trades"
                                                    }
@@ -39,15 +39,15 @@
                                             "ask":  50507.07,
                                             "mid":  50499.500,
                                             "observed_at_jst":  "2026-12-25T03:14:58+09:00",
-                                            "tick_age_seconds":  6365
+                                            "tick_age_seconds":  9966
                                         },
                                "prev_hour":  {
-                                                 "start_jst":  "2026-12-25T04:00:00+09:00",
+                                                 "start_jst":  "2026-12-25T05:00:00+09:00",
                                                  "status":  "NO_BAR",
                                                  "note":  "history_not_synced_or_no_trades"
                                              },
                                "current_hour":  {
-                                                    "start_jst":  "2026-12-25T05:00:00+09:00",
+                                                    "start_jst":  "2026-12-25T06:00:00+09:00",
                                                     "status":  "NO_BAR",
                                                     "note":  "history_not_synced_or_no_trades"
                                                 }
@@ -62,15 +62,15 @@
                                                   "ask":  27966.32,
                                                   "mid":  27964.845,
                                                   "observed_at_jst":  "2026-12-25T03:14:43+09:00",
-                                                  "tick_age_seconds":  6380
+                                                  "tick_age_seconds":  9981
                                               },
                                      "prev_hour":  {
-                                                       "start_jst":  "2026-12-25T04:00:00+09:00",
+                                                       "start_jst":  "2026-12-25T05:00:00+09:00",
                                                        "status":  "NO_BAR",
                                                        "note":  "history_not_synced_or_no_trades"
                                                    },
                                      "current_hour":  {
-                                                          "start_jst":  "2026-12-25T05:00:00+09:00",
+                                                          "start_jst":  "2026-12-25T06:00:00+09:00",
                                                           "status":  "NO_BAR",
                                                           "note":  "history_not_synced_or_no_trades"
                                                       }
@@ -85,15 +85,15 @@
                                             "ask":  80.43,
                                             "mid":  80.370,
                                             "observed_at_jst":  "2026-12-25T03:44:57+09:00",
-                                            "tick_age_seconds":  4566
+                                            "tick_age_seconds":  8167
                                         },
                                "prev_hour":  {
-                                                 "start_jst":  "2026-12-25T04:00:00+09:00",
+                                                 "start_jst":  "2026-12-25T05:00:00+09:00",
                                                  "status":  "NO_BAR",
                                                  "note":  "history_not_synced_or_no_trades"
                                              },
                                "current_hour":  {
-                                                    "start_jst":  "2026-12-25T05:00:00+09:00",
+                                                    "start_jst":  "2026-12-25T06:00:00+09:00",
                                                     "status":  "NO_BAR",
                                                     "note":  "history_not_synced_or_no_trades"
                                                 }
@@ -104,35 +104,35 @@
                                   "status":  "OK",
                                   "reason":  null,
                                   "last":  {
-                                               "bid":  48303.48,
-                                               "ask":  48337.10,
-                                               "mid":  48320.290,
-                                               "observed_at_jst":  "2026-12-25T05:01:04+09:00",
-                                               "tick_age_seconds":  0
+                                               "bid":  48587.09,
+                                               "ask":  48613.77,
+                                               "mid":  48600.430,
+                                               "observed_at_jst":  "2026-12-25T06:01:02+09:00",
+                                               "tick_age_seconds":  2
                                            },
                                   "prev_hour":  {
-                                                    "start_jst":  "2026-12-25T04:00:00+09:00",
-                                                    "end_jst":  "2026-12-25T05:00:00+09:00",
-                                                    "open":  48704.27,
-                                                    "high":  48747.62,
-                                                    "low":  48322.83,
-                                                    "close":  48390.21,
-                                                    "range":  424.79,
-                                                    "change":  -314.06,
-                                                    "change_pct":  -0.645,
+                                                    "start_jst":  "2026-12-25T05:00:00+09:00",
+                                                    "end_jst":  "2026-12-25T06:00:00+09:00",
+                                                    "open":  48386.48,
+                                                    "high":  48663.35,
+                                                    "low":  48230.84,
+                                                    "close":  48617.91,
+                                                    "range":  432.51,
+                                                    "change":  231.43,
+                                                    "change_pct":  0.478,
                                                     "confirmed":  true,
                                                     "price":  "bid"
                                                 },
                                   "current_hour":  {
-                                                       "start_jst":  "2026-12-25T05:00:00+09:00",
-                                                       "end_jst":  "2026-12-25T06:00:00+09:00",
-                                                       "open":  48386.48,
-                                                       "high":  48388.85,
-                                                       "low":  48301.36,
-                                                       "close":  48301.36,
-                                                       "range":  87.49,
-                                                       "change":  -85.12,
-                                                       "change_pct":  -0.176,
+                                                       "start_jst":  "2026-12-25T06:00:00+09:00",
+                                                       "end_jst":  "2026-12-25T07:00:00+09:00",
+                                                       "open":  48615.03,
+                                                       "high":  48615.03,
+                                                       "low":  48582.71,
+                                                       "close":  48587.09,
+                                                       "range":  32.32,
+                                                       "change":  -27.94,
+                                                       "change_pct":  -0.057,
                                                        "confirmed":  false,
                                                        "price":  "bid"
                                                    }
@@ -147,15 +147,15 @@
                                                  "ask":  16.631,
                                                  "mid":  16.1800,
                                                  "observed_at_jst":  "2026-08-19T09:57:45+09:00",
-                                                 "tick_age_seconds":  11041398
+                                                 "tick_age_seconds":  11044999
                                              },
                                     "prev_hour":  {
-                                                      "start_jst":  "2026-12-25T04:00:00+09:00",
+                                                      "start_jst":  "2026-12-25T05:00:00+09:00",
                                                       "status":  "NO_BAR",
                                                       "note":  "history_not_synced_or_no_trades"
                                                   },
                                     "current_hour":  {
-                                                         "start_jst":  "2026-12-25T05:00:00+09:00",
+                                                         "start_jst":  "2026-12-25T06:00:00+09:00",
                                                          "status":  "NO_BAR",
                                                          "note":  "history_not_synced_or_no_trades"
                                                      }
@@ -166,34 +166,34 @@
                                "status":  "OK",
                                "reason":  null,
                                "last":  {
-                                            "value":  106.089,
-                                            "observed_at_jst":  "2026-12-25T05:01:04+09:00",
-                                            "tick_age_seconds":  8
+                                            "value":  106.117,
+                                            "observed_at_jst":  "2026-12-25T06:01:05+09:00",
+                                            "tick_age_seconds":  5
                                         },
                                "prev_hour":  {
-                                                 "start_jst":  "2026-12-25T04:00:00+09:00",
-                                                 "end_jst":  "2026-12-25T05:00:00+09:00",
-                                                 "open":  106.075,
-                                                 "close":  106.091,
-                                                 "high":  106.103,
-                                                 "low":  106.072,
-                                                 "range":  0.031,
-                                                 "change":  0.016,
-                                                 "change_pct":  0.015,
+                                                 "start_jst":  "2026-12-25T05:00:00+09:00",
+                                                 "end_jst":  "2026-12-25T06:00:00+09:00",
+                                                 "open":  106.092,
+                                                 "close":  106.118,
+                                                 "high":  106.131,
+                                                 "low":  106.092,
+                                                 "range":  0.040,
+                                                 "change":  0.026,
+                                                 "change_pct":  0.025,
                                                  "high_low_method":  "m5_close_samples",
                                                  "samples":  12,
                                                  "confirmed":  true
                                              },
                                "current_hour":  {
-                                                    "start_jst":  "2026-12-25T05:00:00+09:00",
-                                                    "end_jst":  "2026-12-25T06:00:00+09:00",
-                                                    "open":  106.092,
-                                                    "close":  106.090,
-                                                    "high":  106.092,
-                                                    "low":  106.090,
-                                                    "range":  0.002,
-                                                    "change":  -0.002,
-                                                    "change_pct":  -0.002,
+                                                    "start_jst":  "2026-12-25T06:00:00+09:00",
+                                                    "end_jst":  "2026-12-25T07:00:00+09:00",
+                                                    "open":  106.118,
+                                                    "close":  106.119,
+                                                    "high":  106.119,
+                                                    "low":  106.118,
+                                                    "range":  0.001,
+                                                    "change":  0.001,
+                                                    "change_pct":  0.001,
                                                     "high_low_method":  "m5_close_samples",
                                                     "samples":  1,
                                                     "confirmed":  false
@@ -466,7 +466,7 @@
                                             ]
                              }
                   },
-    "published_at_jst":  "2026-12-25T05:02:01+09:00",
+    "published_at_jst":  "2026-12-25T06:02:02+09:00",
     "feed_status":  "OK",
     "mt4_file_age_minutes":  1,
     "timezone":  "Asia/Tokyo (UTC+09:00)。時刻はすべて日本時間",
