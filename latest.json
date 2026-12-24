@@ -1,7 +1,7 @@
 {
     "schema":  "gold-market-feed/mt4-v1",
     "ea_version":  "1.01",
-    "generated_at_jst":  "2026-12-25T06:01:04+09:00",
+    "generated_at_jst":  "2026-12-25T07:01:04+09:00",
     "terminal_connected":  true,
     "server":  "FXGT-Live3",
     "server_utc_offset_seconds":  10800,
@@ -9,22 +9,22 @@
                    "XAUUSD":  {
                                   "source":  "FXGT MT4",
                                   "broker_symbol":  "XAUUSD",
-                                  "status":  "DELAYED",
-                                  "reason":  "stale_tick",
+                                  "status":  "MARKET_CLOSED",
+                                  "reason":  "session_closed",
                                   "last":  {
                                                "bid":  3636.84,
                                                "ask":  3637.24,
                                                "mid":  3637.040,
                                                "observed_at_jst":  "2026-12-25T03:44:58+09:00",
-                                               "tick_age_seconds":  8166
+                                               "tick_age_seconds":  11766
                                            },
                                   "prev_hour":  {
-                                                    "start_jst":  "2026-12-25T05:00:00+09:00",
+                                                    "start_jst":  "2026-12-25T06:00:00+09:00",
                                                     "status":  "NO_BAR",
                                                     "note":  "history_not_synced_or_no_trades"
                                                 },
                                   "current_hour":  {
-                                                       "start_jst":  "2026-12-25T06:00:00+09:00",
+                                                       "start_jst":  "2026-12-25T07:00:00+09:00",
                                                        "status":  "NO_BAR",
                                                        "note":  "history_not_synced_or_no_trades"
                                                    }
@@ -32,22 +32,22 @@
                    "DOW":  {
                                "source":  "FXGT MT4",
                                "broker_symbol":  "US30",
-                               "status":  "DELAYED",
-                               "reason":  "stale_tick",
+                               "status":  "MARKET_CLOSED",
+                               "reason":  "session_closed",
                                "last":  {
                                             "bid":  50491.93,
                                             "ask":  50507.07,
                                             "mid":  50499.500,
                                             "observed_at_jst":  "2026-12-25T03:14:58+09:00",
-                                            "tick_age_seconds":  9966
+                                            "tick_age_seconds":  13566
                                         },
                                "prev_hour":  {
-                                                 "start_jst":  "2026-12-25T05:00:00+09:00",
+                                                 "start_jst":  "2026-12-25T06:00:00+09:00",
                                                  "status":  "NO_BAR",
                                                  "note":  "history_not_synced_or_no_trades"
                                              },
                                "current_hour":  {
-                                                    "start_jst":  "2026-12-25T06:00:00+09:00",
+                                                    "start_jst":  "2026-12-25T07:00:00+09:00",
                                                     "status":  "NO_BAR",
                                                     "note":  "history_not_synced_or_no_trades"
                                                 }
@@ -55,22 +55,22 @@
                    "NASDAQ100":  {
                                      "source":  "FXGT MT4",
                                      "broker_symbol":  "US100",
-                                     "status":  "DELAYED",
-                                     "reason":  "stale_tick",
+                                     "status":  "MARKET_CLOSED",
+                                     "reason":  "session_closed",
                                      "last":  {
                                                   "bid":  27963.37,
                                                   "ask":  27966.32,
                                                   "mid":  27964.845,
                                                   "observed_at_jst":  "2026-12-25T03:14:43+09:00",
-                                                  "tick_age_seconds":  9981
+                                                  "tick_age_seconds":  13581
                                               },
                                      "prev_hour":  {
-                                                       "start_jst":  "2026-12-25T05:00:00+09:00",
+                                                       "start_jst":  "2026-12-25T06:00:00+09:00",
                                                        "status":  "NO_BAR",
                                                        "note":  "history_not_synced_or_no_trades"
                                                    },
                                      "current_hour":  {
-                                                          "start_jst":  "2026-12-25T06:00:00+09:00",
+                                                          "start_jst":  "2026-12-25T07:00:00+09:00",
                                                           "status":  "NO_BAR",
                                                           "note":  "history_not_synced_or_no_trades"
                                                       }
@@ -78,22 +78,22 @@
                    "WTI":  {
                                "source":  "FXGT MT4",
                                "broker_symbol":  "USOil",
-                               "status":  "DELAYED",
-                               "reason":  "stale_tick",
+                               "status":  "MARKET_CLOSED",
+                               "reason":  "session_closed",
                                "last":  {
                                             "bid":  80.31,
                                             "ask":  80.43,
                                             "mid":  80.370,
                                             "observed_at_jst":  "2026-12-25T03:44:57+09:00",
-                                            "tick_age_seconds":  8167
+                                            "tick_age_seconds":  11767
                                         },
                                "prev_hour":  {
-                                                 "start_jst":  "2026-12-25T05:00:00+09:00",
+                                                 "start_jst":  "2026-12-25T06:00:00+09:00",
                                                  "status":  "NO_BAR",
                                                  "note":  "history_not_synced_or_no_trades"
                                              },
                                "current_hour":  {
-                                                    "start_jst":  "2026-12-25T06:00:00+09:00",
+                                                    "start_jst":  "2026-12-25T07:00:00+09:00",
                                                     "status":  "NO_BAR",
                                                     "note":  "history_not_synced_or_no_trades"
                                                 }
@@ -104,35 +104,35 @@
                                   "status":  "OK",
                                   "reason":  null,
                                   "last":  {
-                                               "bid":  48587.09,
-                                               "ask":  48613.77,
-                                               "mid":  48600.430,
-                                               "observed_at_jst":  "2026-12-25T06:01:02+09:00",
-                                               "tick_age_seconds":  2
+                                               "bid":  48604.69,
+                                               "ask":  48643.52,
+                                               "mid":  48624.105,
+                                               "observed_at_jst":  "2026-12-25T07:01:05+09:00",
+                                               "tick_age_seconds":  0
                                            },
                                   "prev_hour":  {
-                                                    "start_jst":  "2026-12-25T05:00:00+09:00",
-                                                    "end_jst":  "2026-12-25T06:00:00+09:00",
-                                                    "open":  48386.48,
-                                                    "high":  48663.35,
-                                                    "low":  48230.84,
-                                                    "close":  48617.91,
-                                                    "range":  432.51,
-                                                    "change":  231.43,
-                                                    "change_pct":  0.478,
+                                                    "start_jst":  "2026-12-25T06:00:00+09:00",
+                                                    "end_jst":  "2026-12-25T07:00:00+09:00",
+                                                    "open":  48615.03,
+                                                    "high":  48639.50,
+                                                    "low":  48441.67,
+                                                    "close":  48618.03,
+                                                    "range":  197.83,
+                                                    "change":  3.00,
+                                                    "change_pct":  0.006,
                                                     "confirmed":  true,
                                                     "price":  "bid"
                                                 },
                                   "current_hour":  {
-                                                       "start_jst":  "2026-12-25T06:00:00+09:00",
-                                                       "end_jst":  "2026-12-25T07:00:00+09:00",
-                                                       "open":  48615.03,
-                                                       "high":  48615.03,
-                                                       "low":  48582.71,
-                                                       "close":  48587.09,
-                                                       "range":  32.32,
-                                                       "change":  -27.94,
-                                                       "change_pct":  -0.057,
+                                                       "start_jst":  "2026-12-25T07:00:00+09:00",
+                                                       "end_jst":  "2026-12-25T08:00:00+09:00",
+                                                       "open":  48619.53,
+                                                       "high":  48619.53,
+                                                       "low":  48604.65,
+                                                       "close":  48604.65,
+                                                       "range":  14.88,
+                                                       "change":  -14.88,
+                                                       "change_pct":  -0.031,
                                                        "confirmed":  false,
                                                        "price":  "bid"
                                                    }
@@ -140,22 +140,22 @@
                    "VIX_FXGT":  {
                                     "source":  "FXGT MT4",
                                     "broker_symbol":  "VIX",
-                                    "status":  "DELAYED",
-                                    "reason":  "stale_tick",
+                                    "status":  "MARKET_CLOSED",
+                                    "reason":  "session_closed",
                                     "last":  {
                                                  "bid":  15.729,
                                                  "ask":  16.631,
                                                  "mid":  16.1800,
                                                  "observed_at_jst":  "2026-08-19T09:57:45+09:00",
-                                                 "tick_age_seconds":  11044999
+                                                 "tick_age_seconds":  11048599
                                              },
                                     "prev_hour":  {
-                                                      "start_jst":  "2026-12-25T05:00:00+09:00",
+                                                      "start_jst":  "2026-12-25T06:00:00+09:00",
                                                       "status":  "NO_BAR",
                                                       "note":  "history_not_synced_or_no_trades"
                                                   },
                                     "current_hour":  {
-                                                         "start_jst":  "2026-12-25T06:00:00+09:00",
+                                                         "start_jst":  "2026-12-25T07:00:00+09:00",
                                                          "status":  "NO_BAR",
                                                          "note":  "history_not_synced_or_no_trades"
                                                      }
@@ -166,18 +166,18 @@
                                "status":  "OK",
                                "reason":  null,
                                "last":  {
-                                            "value":  106.117,
-                                            "observed_at_jst":  "2026-12-25T06:01:05+09:00",
-                                            "tick_age_seconds":  5
+                                            "value":  106.103,
+                                            "observed_at_jst":  "2026-12-25T07:00:51+09:00",
+                                            "tick_age_seconds":  68
                                         },
                                "prev_hour":  {
-                                                 "start_jst":  "2026-12-25T05:00:00+09:00",
-                                                 "end_jst":  "2026-12-25T06:00:00+09:00",
-                                                 "open":  106.092,
-                                                 "close":  106.118,
-                                                 "high":  106.131,
-                                                 "low":  106.092,
-                                                 "range":  0.040,
+                                                 "start_jst":  "2026-12-25T06:00:00+09:00",
+                                                 "end_jst":  "2026-12-25T07:00:00+09:00",
+                                                 "open":  106.118,
+                                                 "close":  106.144,
+                                                 "high":  106.144,
+                                                 "low":  106.113,
+                                                 "range":  0.031,
                                                  "change":  0.026,
                                                  "change_pct":  0.025,
                                                  "high_low_method":  "m5_close_samples",
@@ -185,18 +185,9 @@
                                                  "confirmed":  true
                                              },
                                "current_hour":  {
-                                                    "start_jst":  "2026-12-25T06:00:00+09:00",
-                                                    "end_jst":  "2026-12-25T07:00:00+09:00",
-                                                    "open":  106.118,
-                                                    "close":  106.119,
-                                                    "high":  106.119,
-                                                    "low":  106.118,
-                                                    "range":  0.001,
-                                                    "change":  0.001,
-                                                    "change_pct":  0.001,
-                                                    "high_low_method":  "m5_close_samples",
-                                                    "samples":  1,
-                                                    "confirmed":  false
+                                                    "start_jst":  "2026-12-25T07:00:00+09:00",
+                                                    "status":  "NO_BAR",
+                                                    "note":  "history_not_synced_or_no_trades"
                                                 }
                            },
                    "US10Y":  {
@@ -466,7 +457,7 @@
                                             ]
                              }
                   },
-    "published_at_jst":  "2026-12-25T06:02:02+09:00",
+    "published_at_jst":  "2026-12-25T07:02:02+09:00",
     "feed_status":  "OK",
     "mt4_file_age_minutes":  1,
     "timezone":  "Asia/Tokyo (UTC+09:00)。時刻はすべて日本時間",
