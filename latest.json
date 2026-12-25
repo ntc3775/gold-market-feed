@@ -1,7 +1,7 @@
 {
     "schema":  "gold-market-feed/mt4-v1",
     "ea_version":  "1.01",
-    "generated_at_jst":  "2026-12-26T06:01:08+09:00",
+    "generated_at_jst":  "2026-12-26T07:01:08+09:00",
     "terminal_connected":  true,
     "server":  "FXGT-Live3",
     "server_utc_offset_seconds":  10800,
@@ -9,22 +9,22 @@
                    "XAUUSD":  {
                                   "source":  "FXGT MT4",
                                   "broker_symbol":  "XAUUSD",
-                                  "status":  "DELAYED",
-                                  "reason":  "stale_tick",
+                                  "status":  "MARKET_CLOSED",
+                                  "reason":  "session_closed",
                                   "last":  {
                                                "bid":  3636.84,
                                                "ask":  3637.24,
                                                "mid":  3637.040,
                                                "observed_at_jst":  "2026-12-25T03:44:58+09:00",
-                                               "tick_age_seconds":  94570
+                                               "tick_age_seconds":  98170
                                            },
                                   "prev_hour":  {
-                                                    "start_jst":  "2026-12-26T05:00:00+09:00",
+                                                    "start_jst":  "2026-12-26T06:00:00+09:00",
                                                     "status":  "NO_BAR",
                                                     "note":  "history_not_synced_or_no_trades"
                                                 },
                                   "current_hour":  {
-                                                       "start_jst":  "2026-12-26T06:00:00+09:00",
+                                                       "start_jst":  "2026-12-26T07:00:00+09:00",
                                                        "status":  "NO_BAR",
                                                        "note":  "history_not_synced_or_no_trades"
                                                    }
@@ -32,22 +32,22 @@
                    "DOW":  {
                                "source":  "FXGT MT4",
                                "broker_symbol":  "US30",
-                               "status":  "DELAYED",
-                               "reason":  "stale_tick",
+                               "status":  "MARKET_CLOSED",
+                               "reason":  "session_closed",
                                "last":  {
                                             "bid":  50491.93,
                                             "ask":  50507.07,
                                             "mid":  50499.500,
                                             "observed_at_jst":  "2026-12-25T03:14:58+09:00",
-                                            "tick_age_seconds":  96370
+                                            "tick_age_seconds":  99970
                                         },
                                "prev_hour":  {
-                                                 "start_jst":  "2026-12-26T05:00:00+09:00",
+                                                 "start_jst":  "2026-12-26T06:00:00+09:00",
                                                  "status":  "NO_BAR",
                                                  "note":  "history_not_synced_or_no_trades"
                                              },
                                "current_hour":  {
-                                                    "start_jst":  "2026-12-26T06:00:00+09:00",
+                                                    "start_jst":  "2026-12-26T07:00:00+09:00",
                                                     "status":  "NO_BAR",
                                                     "note":  "history_not_synced_or_no_trades"
                                                 }
@@ -55,22 +55,22 @@
                    "NASDAQ100":  {
                                      "source":  "FXGT MT4",
                                      "broker_symbol":  "US100",
-                                     "status":  "DELAYED",
-                                     "reason":  "stale_tick",
+                                     "status":  "MARKET_CLOSED",
+                                     "reason":  "session_closed",
                                      "last":  {
                                                   "bid":  27963.37,
                                                   "ask":  27966.32,
                                                   "mid":  27964.845,
                                                   "observed_at_jst":  "2026-12-25T03:14:43+09:00",
-                                                  "tick_age_seconds":  96385
+                                                  "tick_age_seconds":  99985
                                               },
                                      "prev_hour":  {
-                                                       "start_jst":  "2026-12-26T05:00:00+09:00",
+                                                       "start_jst":  "2026-12-26T06:00:00+09:00",
                                                        "status":  "NO_BAR",
                                                        "note":  "history_not_synced_or_no_trades"
                                                    },
                                      "current_hour":  {
-                                                          "start_jst":  "2026-12-26T06:00:00+09:00",
+                                                          "start_jst":  "2026-12-26T07:00:00+09:00",
                                                           "status":  "NO_BAR",
                                                           "note":  "history_not_synced_or_no_trades"
                                                       }
@@ -78,22 +78,22 @@
                    "WTI":  {
                                "source":  "FXGT MT4",
                                "broker_symbol":  "USOil",
-                               "status":  "DELAYED",
-                               "reason":  "stale_tick",
+                               "status":  "MARKET_CLOSED",
+                               "reason":  "session_closed",
                                "last":  {
                                             "bid":  80.31,
                                             "ask":  80.43,
                                             "mid":  80.370,
                                             "observed_at_jst":  "2026-12-25T03:44:57+09:00",
-                                            "tick_age_seconds":  94571
+                                            "tick_age_seconds":  98171
                                         },
                                "prev_hour":  {
-                                                 "start_jst":  "2026-12-26T05:00:00+09:00",
+                                                 "start_jst":  "2026-12-26T06:00:00+09:00",
                                                  "status":  "NO_BAR",
                                                  "note":  "history_not_synced_or_no_trades"
                                              },
                                "current_hour":  {
-                                                    "start_jst":  "2026-12-26T06:00:00+09:00",
+                                                    "start_jst":  "2026-12-26T07:00:00+09:00",
                                                     "status":  "NO_BAR",
                                                     "note":  "history_not_synced_or_no_trades"
                                                 }
@@ -104,19 +104,19 @@
                                   "status":  "OK",
                                   "reason":  null,
                                   "last":  {
-                                               "bid":  49462.04,
-                                               "ask":  49490.78,
-                                               "mid":  49476.410,
-                                               "observed_at_jst":  "2026-12-26T06:01:07+09:00",
-                                               "tick_age_seconds":  1
+                                               "bid":  49839.78,
+                                               "ask":  49866.49,
+                                               "mid":  49853.135,
+                                               "observed_at_jst":  "2026-12-26T07:01:08+09:00",
+                                               "tick_age_seconds":  0
                                            },
                                   "prev_hour":  {
-                                                    "start_jst":  "2026-12-26T05:00:00+09:00",
+                                                    "start_jst":  "2026-12-26T06:00:00+09:00",
                                                     "status":  "NO_BAR",
                                                     "note":  "history_not_synced_or_no_trades"
                                                 },
                                   "current_hour":  {
-                                                       "start_jst":  "2026-12-26T06:00:00+09:00",
+                                                       "start_jst":  "2026-12-26T07:00:00+09:00",
                                                        "status":  "NO_BAR",
                                                        "note":  "history_not_synced_or_no_trades"
                                                    }
@@ -124,22 +124,22 @@
                    "VIX_FXGT":  {
                                     "source":  "FXGT MT4",
                                     "broker_symbol":  "VIX",
-                                    "status":  "DELAYED",
-                                    "reason":  "stale_tick",
+                                    "status":  "MARKET_CLOSED",
+                                    "reason":  "session_closed",
                                     "last":  {
                                                  "bid":  15.729,
                                                  "ask":  16.631,
                                                  "mid":  16.1800,
                                                  "observed_at_jst":  "2026-08-19T09:57:45+09:00",
-                                                 "tick_age_seconds":  11131403
+                                                 "tick_age_seconds":  11135003
                                              },
                                     "prev_hour":  {
-                                                      "start_jst":  "2026-12-26T05:00:00+09:00",
+                                                      "start_jst":  "2026-12-26T06:00:00+09:00",
                                                       "status":  "NO_BAR",
                                                       "note":  "history_not_synced_or_no_trades"
                                                   },
                                     "current_hour":  {
-                                                         "start_jst":  "2026-12-26T06:00:00+09:00",
+                                                         "start_jst":  "2026-12-26T07:00:00+09:00",
                                                          "status":  "NO_BAR",
                                                          "note":  "history_not_synced_or_no_trades"
                                                      }
@@ -147,20 +147,20 @@
                    "DXY":  {
                                "source":  "FXGT MT4 (synthetic: ICE USDX formula on EURUSD,USDJPY,GBPUSD,USDCAD,USDSEK,USDCHF mid)",
                                "synthetic":  true,
-                               "status":  "DELAYED",
-                               "reason":  "EURUSD:stale_tick",
+                               "status":  "MARKET_CLOSED",
+                               "reason":  "EURUSD:session_closed",
                                "last":  {
                                             "value":  106.103,
                                             "observed_at_jst":  "2026-12-25T07:00:51+09:00",
-                                            "tick_age_seconds":  82872
+                                            "tick_age_seconds":  86472
                                         },
                                "prev_hour":  {
-                                                 "start_jst":  "2026-12-26T05:00:00+09:00",
+                                                 "start_jst":  "2026-12-26T06:00:00+09:00",
                                                  "status":  "NO_BAR",
                                                  "note":  "history_not_synced_or_no_trades"
                                              },
                                "current_hour":  {
-                                                    "start_jst":  "2026-12-26T06:00:00+09:00",
+                                                    "start_jst":  "2026-12-26T07:00:00+09:00",
                                                     "status":  "NO_BAR",
                                                     "note":  "history_not_synced_or_no_trades"
                                                 }
@@ -432,7 +432,7 @@
                                             ]
                              }
                   },
-    "published_at_jst":  "2026-12-26T06:02:02+09:00",
+    "published_at_jst":  "2026-12-26T07:02:02+09:00",
     "feed_status":  "OK",
     "mt4_file_age_minutes":  0.9,
     "timezone":  "Asia/Tokyo (UTC+09:00)。時刻はすべて日本時間",
