@@ -1,7 +1,7 @@
 {
     "schema":  "gold-market-feed/mt4-v1",
     "ea_version":  "1.01",
-    "generated_at_jst":  "2026-12-28T01:01:04+09:00",
+    "generated_at_jst":  "2026-12-28T01:35:04+09:00",
     "terminal_connected":  true,
     "server":  "FXGT-Live3",
     "server_utc_offset_seconds":  10800,
@@ -16,7 +16,7 @@
                                                "ask":  3637.24,
                                                "mid":  3637.040,
                                                "observed_at_jst":  "2026-12-25T03:44:58+09:00",
-                                               "tick_age_seconds":  249366
+                                               "tick_age_seconds":  251406
                                            },
                                   "prev_hour":  {
                                                     "start_jst":  "2026-12-28T00:00:00+09:00",
@@ -39,7 +39,7 @@
                                             "ask":  50507.07,
                                             "mid":  50499.500,
                                             "observed_at_jst":  "2026-12-25T03:14:58+09:00",
-                                            "tick_age_seconds":  251166
+                                            "tick_age_seconds":  253206
                                         },
                                "prev_hour":  {
                                                  "start_jst":  "2026-12-28T00:00:00+09:00",
@@ -62,7 +62,7 @@
                                                   "ask":  27966.32,
                                                   "mid":  27964.845,
                                                   "observed_at_jst":  "2026-12-25T03:14:43+09:00",
-                                                  "tick_age_seconds":  251181
+                                                  "tick_age_seconds":  253221
                                               },
                                      "prev_hour":  {
                                                        "start_jst":  "2026-12-28T00:00:00+09:00",
@@ -85,7 +85,7 @@
                                             "ask":  80.43,
                                             "mid":  80.370,
                                             "observed_at_jst":  "2026-12-25T03:44:57+09:00",
-                                            "tick_age_seconds":  249367
+                                            "tick_age_seconds":  251407
                                         },
                                "prev_hour":  {
                                                  "start_jst":  "2026-12-28T00:00:00+09:00",
@@ -104,11 +104,11 @@
                                   "status":  "OK",
                                   "reason":  null,
                                   "last":  {
-                                               "bid":  49974.73,
-                                               "ask":  49998.27,
-                                               "mid":  49986.500,
-                                               "observed_at_jst":  "2026-12-28T01:01:04+09:00",
-                                               "tick_age_seconds":  0
+                                               "bid":  49895.34,
+                                               "ask":  49923.82,
+                                               "mid":  49909.580,
+                                               "observed_at_jst":  "2026-12-28T01:35:01+09:00",
+                                               "tick_age_seconds":  3
                                            },
                                   "prev_hour":  {
                                                     "start_jst":  "2026-12-28T00:00:00+09:00",
@@ -131,7 +131,7 @@
                                                  "ask":  16.631,
                                                  "mid":  16.1800,
                                                  "observed_at_jst":  "2026-08-19T09:57:45+09:00",
-                                                 "tick_age_seconds":  11286199
+                                                 "tick_age_seconds":  11288239
                                              },
                                     "prev_hour":  {
                                                       "start_jst":  "2026-12-28T00:00:00+09:00",
@@ -152,7 +152,7 @@
                                "last":  {
                                             "value":  106.103,
                                             "observed_at_jst":  "2026-12-25T07:00:51+09:00",
-                                            "tick_age_seconds":  237668
+                                            "tick_age_seconds":  239708
                                         },
                                "prev_hour":  {
                                                  "start_jst":  "2026-12-28T00:00:00+09:00",
@@ -432,9 +432,9 @@
                                             ]
                              }
                   },
-    "published_at_jst":  "2026-12-28T01:02:02+09:00",
-    "feed_status":  "OK",
-    "mt4_file_age_minutes":  1,
+    "published_at_jst":  "2026-12-28T08:02:02+09:00",
+    "feed_status":  "MT4_FEED_STALE",
+    "mt4_file_age_minutes":  387,
     "timezone":  "Asia/Tokyo (UTC+09:00)。時刻はすべて日本時間",
     "asset_names":  {
                         "XAUUSD":  "XAU/USD（FXGT）",
