@@ -173,13 +173,13 @@
                                  "frequency":  "daily",
                                  "last":  {
                                               "value":  5.04,
-                                              "date":  "2026-12-24",
+                                              "date":  "2026-12-28",
                                               "observed_at_jst":  null
                                           },
                                  "prev_day":  {
-                                                  "value":  5.03,
-                                                  "date":  "2026-12-23",
-                                                  "change":  0.01
+                                                  "value":  5.04,
+                                                  "date":  "2026-12-24",
+                                                  "change":  0
                                               },
                                  "prev_hour":  null,
                                  "current_hour":  null,
@@ -432,9 +432,9 @@
                                             ]
                              }
                   },
-    "published_at_jst":  "2026-12-29T05:02:02+09:00",
+    "published_at_jst":  "2026-12-29T06:02:02+09:00",
     "feed_status":  "MT4_FEED_STALE",
-    "mt4_file_age_minutes":  1647,
+    "mt4_file_age_minutes":  1707,
     "timezone":  "Asia/Tokyo (UTC+09:00)。時刻はすべて日本時間",
     "asset_names":  {
                         "XAUUSD":  "XAU/USD（FXGT）",
