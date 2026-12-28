@@ -432,9 +432,9 @@
                                             ]
                              }
                   },
-    "published_at_jst":  "2026-12-28T16:02:02+09:00",
+    "published_at_jst":  "2026-12-28T17:02:02+09:00",
     "feed_status":  "MT4_FEED_STALE",
-    "mt4_file_age_minutes":  867,
+    "mt4_file_age_minutes":  927,
     "timezone":  "Asia/Tokyo (UTC+09:00)。時刻はすべて日本時間",
     "asset_names":  {
                         "XAUUSD":  "XAU/USD（FXGT）",
