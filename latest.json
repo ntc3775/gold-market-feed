@@ -182,24 +182,11 @@
                                                 }
                            },
                    "US10Y":  {
-                                 "source":  "U.S. Treasury Daily Par Yield Curve (10 Yr)",
-                                 "source_url":  "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
-                                 "status":  "OK",
-                                 "reason":  null,
+                                 "source":  "U.S. Treasury / FRED",
+                                 "status":  "FETCH_FAILED",
+                                 "reason":  "treasury: リモート サーバーがエラーを返しました: (404) 見つかりません / fred: 処理がタイムアウトになりました。",
                                  "frequency":  "daily",
-                                 "last":  {
-                                              "value":  5.06,
-                                              "date":  "2026-12-30",
-                                              "observed_at_jst":  null
-                                          },
-                                 "prev_day":  {
-                                                  "value":  5.07,
-                                                  "date":  "2026-12-29",
-                                                  "change":  -0.01
-                                              },
-                                 "prev_hour":  null,
-                                 "current_hour":  null,
-                                 "note":  "米10年債利回り（%）の日次値（米国時間の前営業日。毎時の値はなし）"
+                                 "last":  null
                              },
                    "VIX":  {
                                "source":  "Cboe VIX daily history (close)",
@@ -448,9 +435,9 @@
                                             ]
                              }
                   },
-    "published_at_jst":  "2026-12-31T23:02:01+09:00",
+    "published_at_jst":  "2027-01-01T00:02:01+09:00",
     "feed_status":  "MT4_FEED_STALE",
-    "mt4_file_age_minutes":  2839.6,
+    "mt4_file_age_minutes":  2899.6,
     "timezone":  "Asia/Tokyo (UTC+09:00)。時刻はすべて日本時間",
     "asset_names":  {
                         "XAUUSD":  "XAU/USD（FXGT）",
